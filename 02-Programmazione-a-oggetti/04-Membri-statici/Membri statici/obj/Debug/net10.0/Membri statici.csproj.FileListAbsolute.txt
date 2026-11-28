@@ -1,0 +1,17 @@
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\bin\Debug\net10.0\Membri statici.exe
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\bin\Debug\net10.0\Membri statici.deps.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\bin\Debug\net10.0\Membri statici.runtimeconfig.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\bin\Debug\net10.0\Membri statici.runtimeconfig.dev.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\bin\Debug\net10.0\Membri statici.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\bin\Debug\net10.0\Membri statici.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.AssemblyInfoInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.AssemblyInfo.cs
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.csproj.CoreCompileInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.sourcelink.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\refint\Membri statici.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri statici.genruntimeconfig.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\ref\Membri statici.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\04-Membri-statici\Membri statici\obj\Debug\net10.0\Membri s.862A8117.Up2Date
