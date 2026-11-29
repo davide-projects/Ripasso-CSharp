@@ -1,0 +1,17 @@
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\bin\Debug\net10.0\Enum-Record.exe
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\bin\Debug\net10.0\Enum-Record.deps.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\bin\Debug\net10.0\Enum-Record.runtimeconfig.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\bin\Debug\net10.0\Enum-Record.runtimeconfig.dev.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\bin\Debug\net10.0\Enum-Record.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\bin\Debug\net10.0\Enum-Record.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.AssemblyInfoInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.AssemblyInfo.cs
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.csproj.CoreCompileInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.sourcelink.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\refint\Enum-Record.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Record.genruntimeconfig.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\ref\Enum-Record.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\05-Enum-e-record\Enum-Record\obj\Debug\net10.0\Enum-Rec.E82159DA.Up2Date
