@@ -1,0 +1,17 @@
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\bin\Debug\net10.0\Ereditarietà.exe
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\bin\Debug\net10.0\Ereditarietà.deps.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\bin\Debug\net10.0\Ereditarietà.runtimeconfig.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\bin\Debug\net10.0\Ereditarietà.runtimeconfig.dev.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\bin\Debug\net10.0\Ereditarietà.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\bin\Debug\net10.0\Ereditarietà.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.AssemblyInfoInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.AssemblyInfo.cs
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.csproj.CoreCompileInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.sourcelink.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\refint\Ereditarietà.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditarietà.genruntimeconfig.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\ref\Ereditarietà.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\06-Ereditarieta\Ereditarietà\obj\Debug\net10.0\Ereditar.2CC46E0D.Up2Date
