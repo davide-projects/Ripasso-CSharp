@@ -1,0 +1,17 @@
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\bin\Debug\net10.0\Interfacce.exe
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\bin\Debug\net10.0\Interfacce.deps.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\bin\Debug\net10.0\Interfacce.runtimeconfig.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\bin\Debug\net10.0\Interfacce.runtimeconfig.dev.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\bin\Debug\net10.0\Interfacce.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\bin\Debug\net10.0\Interfacce.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.AssemblyInfoInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.AssemblyInfo.cs
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.csproj.CoreCompileInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.sourcelink.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\refint\Interfacce.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.genruntimeconfig.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\ref\Interfacce.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\08-Interfacce\Interfacce\obj\Debug\net10.0\Interfacce.csproj.Up2Date
