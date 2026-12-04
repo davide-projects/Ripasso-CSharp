@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Gestione Errori")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e62bf0667d2021b507b7460855aff1622694b5d0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d3a442a7e6ff88026bdb53db6e18d45b7bbc8180")]
 [assembly: System.Reflection.AssemblyProductAttribute("Gestione Errori")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Gestione Errori")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
