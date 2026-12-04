@@ -1,0 +1,17 @@
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\bin\Debug\net10.0\Classi Astratte.exe
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\bin\Debug\net10.0\Classi Astratte.deps.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\bin\Debug\net10.0\Classi Astratte.runtimeconfig.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\bin\Debug\net10.0\Classi Astratte.runtimeconfig.dev.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\bin\Debug\net10.0\Classi Astratte.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\bin\Debug\net10.0\Classi Astratte.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.AssemblyInfoInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.AssemblyInfo.cs
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.csproj.CoreCompileInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.sourcelink.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\refint\Classi Astratte.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi Astratte.genruntimeconfig.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\ref\Classi Astratte.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\09-Classi-astratte\Classi Astratte\obj\Debug\net10.0\Classi A.6C514F9A.Up2Date
