@@ -1,0 +1,17 @@
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\bin\Debug\net10.0\Gestione Errori.exe
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\bin\Debug\net10.0\Gestione Errori.deps.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\bin\Debug\net10.0\Gestione Errori.runtimeconfig.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\bin\Debug\net10.0\Gestione Errori.runtimeconfig.dev.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\bin\Debug\net10.0\Gestione Errori.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\bin\Debug\net10.0\Gestione Errori.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.AssemblyInfoInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.AssemblyInfo.cs
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.csproj.CoreCompileInputs.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.sourcelink.json
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\refint\Gestione Errori.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.pdb
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione Errori.genruntimeconfig.cache
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\ref\Gestione Errori.dll
+C:\Users\A872\source\repos\CSharp-Ripasso-Stage\02-Programmazione-a-oggetti\10-Gestione-errori\Gestione Errori\obj\Debug\net10.0\Gestione.5EA2FC06.Up2Date
